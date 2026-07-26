@@ -15,6 +15,38 @@
 <img width="1562" height="577" alt="image" src="https://github.com/user-attachments/assets/acd8c292-5f82-4896-8f8a-d5583f342fb3" />
 
 <img width="1902" height="662" alt="image" src="https://github.com/user-attachments/assets/ae3e4f8d-85ac-46ca-badc-4fbb01c2895d" />
+7. first full backup your database.
+<img width="1466" height="672" alt="image" src="https://github.com/user-attachments/assets/9c225f9f-efb7-461b-9d24-4a34a576a76f" />
+8. next step to see datafile and their names. 
+<img width="1701" height="672" alt="image" src="https://github.com/user-attachments/assets/04fd453c-5cf2-43db-890d-eb8833ddc612" />
+9. to remove all datafile go to the new terminal and type cd /u01/app/oracle/oradata/ORCL/    then ll
+    now you can see the  directory then $rm * .dbf 
+<img width="1217" height="762" alt="image" src="https://github.com/user-attachments/assets/d8d9cc1d-10f1-4060-a9fa-0d91dd1b866a" />
+10. now you cant not shut down the database, you need to focefully shut down it $shutdown abort;
+     when you startup it again it will showing upto mount mode not open mode becouse datafile is loss.
+<img width="1310" height="756" alt="image" src="https://github.com/user-attachments/assets/ff2d3e3a-429e-46fc-affc-e973e5e87a05" />
+11. now restore database . so command is - RMAN>restore database;
+                                           RMAN>recover database;
+<img width="1862" height="746" alt="image" src="https://github.com/user-attachments/assets/9d09c9a3-9a81-4f39-9d55-ec02f04d552d" />
+
+12. now your database is open . so command is - RMAN>alter database open;   
+                                                RMAN>exit    
+                                                sqlplus>conn / as sysdba
+                                                sqlplus>select name,open_mode from v$database;
+<img width="986" height="717" alt="image" src="https://github.com/user-attachments/assets/8d649ee7-2165-4a67-91fc-dd71636dcc22" />
+13. now type $ll it will show all privious file that has been deleted.
+<img width="1167" height="442" alt="image" src="https://github.com/user-attachments/assets/3d292527-d764-4607-b7a0-65311738b93e" />
+14. create a scenario create a user soham -      then conn to soham user
+<img width="1700" height="370" alt="image" src="https://github.com/user-attachments/assets/41f1b01f-09a1-49be-bdc1-ec61da7f4909" />
+15. then create a table l1 and insert some values into it=
+<img width="1337" height="630" alt="image" src="https://github.com/user-attachments/assets/55ad4a16-8bcf-47ec-9536-117401711b1b" />
+<img width="632" height="602" alt="image" src="https://github.com/user-attachments/assets/4f8d2649-467d-4063-ab3d-55762226cf07" />
+16. 
+
+
+
+
+
 
 
 
