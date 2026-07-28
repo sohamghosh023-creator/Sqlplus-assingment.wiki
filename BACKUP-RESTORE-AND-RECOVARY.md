@@ -40,8 +40,18 @@
 <img width="1700" height="370" alt="image" src="https://github.com/user-attachments/assets/41f1b01f-09a1-49be-bdc1-ec61da7f4909" />
 15. then create a table l1 and insert some values into it=
 <img width="1337" height="630" alt="image" src="https://github.com/user-attachments/assets/55ad4a16-8bcf-47ec-9536-117401711b1b" />
-<img width="632" height="602" alt="image" src="https://github.com/user-attachments/assets/4f8d2649-467d-4063-ab3d-55762226cf07" />
-16. 
+<img width="632" height="602" alt="image" src="https://github.com/user-attachments/assets/4f8d2649-467d-4063-ab3d-55762226cf07" /?
+16.  then remove user.dbf file from tablespace. so command is - cd /u01/app/oracle/product/19.0.0/dbhome_1/ORCL/ 
+     then ll   then rm*.dbf for remove the datafile.
+<img width="1417" height="617" alt="image" src="https://github.com/user-attachments/assets/34f5b110-f239-46bd-8f91-54f45c17983a" />
+
+17. then conn to your sys user / so command is - conn sys/as sysdba; then password oracle
+     then run some command to remove the user table l1 from buffer_cache area , global_buffer area , shard_pool area.
+<img width="1832" height="462" alt="image" src="https://github.com/user-attachments/assets/109889b2-5580-4eb3-bb12-63a9be085588" />
+
+18. then offile the datafile  for restore and recover then conn to !rman target /  then do the datafile online. then        conn soham/oracle.  now can she the table . so command is - select * from l1;
+<img width="1886" height="742" alt="image" src="https://github.com/user-attachments/assets/3e5f09d2-8177-4b23-8d08-ea2d3f4089d3" />
+<img width="1376" height="806" alt="image" src="https://github.com/user-attachments/assets/c864d712-ce2e-4342-aa71-1f3f5739dfc3" />
 
 
 
