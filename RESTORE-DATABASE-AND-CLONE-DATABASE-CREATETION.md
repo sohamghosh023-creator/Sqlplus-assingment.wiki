@@ -17,5 +17,5 @@
 <img width="1917" height="787" alt="image" src="https://github.com/user-attachments/assets/b1f94974-4791-49ec-9451-d26f975f119f" />
 9.  copy the 1st directory to /u03 directory and change the mod permission the login the oracle user
 <img width="1390" height="250" alt="image" src="https://github.com/user-attachments/assets/e79bfd73-85f5-43fd-9f7c-e28342eb1d11" />
-10. 
+10. then cd /u03 then ll  now you can see the backup file
 
