@@ -29,3 +29,9 @@
       now go to the data1 and see is contrilfile came or not you cann see it is there
          now go back to sqlplus 
 <img width="930" height="662" alt="image" src="https://github.com/user-attachments/assets/d1ad03a7-fc23-4386-a29d-7750f8e36c7c" />
+6. now shut down your database > and do startup nomount > then 
+alter system set control_files='+DATA/PROD/control01.ctl','+FRA/PROD/control02.ctl','+DATA1/control03.ctl'scope=spfile;
+   then shut down the database > and startup the database.  now check the contrilfile.
+<img width="1896" height="826" alt="image" src="https://github.com/user-attachments/assets/58ea336f-3bbc-45f0-9ca5-40fbf7506594" />
+<img width="1117" height="302" alt="image" src="https://github.com/user-attachments/assets/d6447181-823a-4f4c-884c-ec7e1fe77caf" />
+
