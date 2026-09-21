@@ -24,4 +24,8 @@
 4. now login to your grid user set your enviorement the type asmcmd > ls > you can see the SATA,DATA1 & FRA is showing
    > cd DATA > ls > cd prod > ls   now you should see the controlfile location
    <img width="415" height="712" alt="image" src="https://github.com/user-attachments/assets/fe879299-a4da-459f-a24b-6f99ee997a18" />
-5.
+5. now copy the controlfile01.ctl to +DATA1 so command is - cp control01.ctl +DATA1/
+                     (ASMCMD ACCEPTS ONYONE SOURCE AND ONE TARGET)
+      now go to the data1 and see is contrilfile came or not you cann see it is there
+         now go back to sqlplus 
+<img width="930" height="662" alt="image" src="https://github.com/user-attachments/assets/d1ad03a7-fc23-4386-a29d-7750f8e36c7c" />
