@@ -23,5 +23,18 @@
    passwd oracle
    passwd grid
 <img width="1186" height="512" alt="image" src="https://github.com/user-attachments/assets/bf0a98bd-2fbb-4b84-92ee-4a86047ae455" />
-
-                            _ PART - 2_
+6. Create the DirectorieS Oracle Database installation
+    mkdir -p /u02/app/oracle
+    mkdir -p /u02/app/oracle/product/19.0.0/dbhome_1
+    chown -R oracle:oinstall /u02
+  
+<img width="1316" height="175" alt="image" src="https://github.com/user-attachments/assets/349b93d5-6940-43d7-8281-f028b65ebe56" />
+7. Create the Directories for Oracle Grid installation
+    mkdir -p /u02/app/grid
+    mkdir -p /u02/app/grid/product/19.0.0/grid_home
+    chown -R grid:oinstall /u02/app/grid
+    chmod -R 775 /u02/app/grid
+<img width="1355" height="275" alt="image" src="https://github.com/user-attachments/assets/aa09a443-645f-4af6-b9fd-b938d47068e5" />
+           
+                                        _  PART 2_
+8.
