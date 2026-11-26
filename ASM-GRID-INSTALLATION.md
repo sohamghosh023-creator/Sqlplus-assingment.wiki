@@ -37,4 +37,9 @@
 <img width="1355" height="275" alt="image" src="https://github.com/user-attachments/assets/aa09a443-645f-4af6-b9fd-b938d47068e5" />
            
                                         _  PART 2_
-8.
+8. Unzip 19c grid software under grid home
+   df -h
+   cd /media/sf_downlods
+   unzip linuxx64_12201_grid_home.zip -d /u01/app/grid/product/19.3.0/grid_home
+<img width="1917" height="772" alt="image" src="https://github.com/user-attachments/assets/aa6d23f6-ce24-48e0-aa0d-0b7bf82bef26" />
+9. 
