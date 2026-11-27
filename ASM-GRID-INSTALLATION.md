@@ -42,4 +42,19 @@
    cd /media/sf_downlods
    unzip linuxx64_12201_grid_home.zip -d /u01/app/grid/product/19.3.0/grid_home
 <img width="1917" height="772" alt="image" src="https://github.com/user-attachments/assets/aa6d23f6-ce24-48e0-aa0d-0b7bf82bef26" />
-9. 
+9. Configure Oracle ASM
+   oracleasm configure -i
+  Default user to own the driver interface []: grid
+  Default group to own the driver interface []: dba
+  Start Oracle ASM library driver on boot (y/n) [n]: y
+  Scan for Oracle ASM disks on boot (y/n): y
+  Writing Oracle ASM library driver configuration: done
+<img width="1387" height="612" alt="image" src="https://github.com/user-attachments/assets/b778628f-32bf-4680-aa72-bc57ad8b5bc5" />
+10. Add 30GB Harddisk
+    Add 30 GB HDD to virtual machine which we will use to create 3 partitions of 10 GB each for our ASM
+    disks. Open Virtual machine &gt;&gt; Settings &gt;&gt; Storage &gt;&gt; Controller: SATA &gt;&gt; Create new disk
+<img width="732" height="571" alt="image" src="https://github.com/user-attachments/assets/1b65c705-6860-4b29-a1d2-6b0c4a4217c9" />
+<img width="947" height="822" alt="image" src="https://github.com/user-attachments/assets/5ea2b7d9-f088-435e-8c67-050ade5355fb" />
+<img width="967" height="845" alt="image" src="https://github.com/user-attachments/assets/9002d571-e314-4c78-b434-f25b0d7e3f8e" />
+<img width="962" height="822" alt="image" src="https://github.com/user-attachments/assets/9ec6f41c-71d4-451e-b0dd-c3b4aebe75ea" />
+<img width="987" height="827" alt="image" src="https://github.com/user-attachments/assets/956449fa-c2c0-445a-a3cf-01556669cf7f" />
