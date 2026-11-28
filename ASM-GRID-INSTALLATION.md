@@ -81,6 +81,24 @@
 
 <img width="1031" height="727" alt="image" src="https://github.com/user-attachments/assets/b38da30b-62fe-46c5-bc96-67d6fa55fb64" />
 <img width="807" height="722" alt="image" src="https://github.com/user-attachments/assets/dfea8885-d081-40cd-ad8d-c2d8859d2425" />
+12. Create separate ASM Disk for each partition
+    oracleasm createdisk CRS1 /dev/sdb1
+    oracleasm createdisk DATA1 /dev/sdb2
+    oracleasm createdisk FRA1 /dev/sdb3
+<img width="1322" height="636" alt="image" src="https://github.com/user-attachments/assets/da01210e-85d5-4560-89ba-b39fd434db4a" />
+13.Install Grid Software
+   cd /u02/app/grid/product/19.0.0/grid_home
+   ll
+  ./gridsetup.sh
+<img width="800" height="617" alt="image" src="https://github.com/user-attachments/assets/9e956a7a-243d-47df-b3b7-88938fff6c13" />
+<img width="800" height="636" alt="image" src="https://github.com/user-attachments/assets/77f9baa2-adc3-4223-9b7c-49bdd3e6ac1d" />
+<img width="796" height="637" alt="image" src="https://github.com/user-attachments/assets/081f2450-f47d-4727-b33d-343e248859ec" />
+<img width="782" height="625" alt="image" src="https://github.com/user-attachments/assets/bf4f9f4f-d19e-4f5a-b4af-a918619dad16" />
+<img width="810" height="615" alt="image" src="https://github.com/user-attachments/assets/944e5d5c-8990-4b80-93f4-c7f6663bc707" />
+<img width="837" height="635" alt="image" src="https://github.com/user-attachments/assets/40d43b84-570f-4c9a-8291-3bb51740b9ea" />
+<img width="786" height="610" alt="image" src="https://github.com/user-attachments/assets/6760e64f-73d9-4d78-8aa3-f464cb0060a4" />
+<img width="810" height="602" alt="image" src="https://github.com/user-attachments/assets/3ccdaeb4-0bb9-4b02-8aff-777d10297b54" />
+<img width="801" height="607" alt="image" src="https://github.com/user-attachments/assets/f1f42a3e-673a-4d3f-b699-72a116122f0f" />
 
 
 
