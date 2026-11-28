@@ -57,4 +57,32 @@
 <img width="947" height="822" alt="image" src="https://github.com/user-attachments/assets/5ea2b7d9-f088-435e-8c67-050ade5355fb" />
 <img width="967" height="845" alt="image" src="https://github.com/user-attachments/assets/9002d571-e314-4c78-b434-f25b0d7e3f8e" />
 <img width="962" height="822" alt="image" src="https://github.com/user-attachments/assets/9ec6f41c-71d4-451e-b0dd-c3b4aebe75ea" />
+11. Start virtual machine and login as root user to format the newly added disk
+    fdisk -l
+    In the above output the/dev/sdb is not yet formatted. Let&#39;s create 3 partitions on sdb
+    fdisk /dev/sdb
+<img width="1150" height="797" alt="image" src="https://github.com/user-attachments/assets/58a637bb-6281-4182-a8ca-9a33ce74b9d3" />
+    n     to create new partition
+    enter
+    enter
+    enter
+    +10G
+    n
+    enter
+    enter
+    enter
+    +10G
+    n
+    enter
+    enter
+    enter
+    enter
+    w     to save partition table
+
+<img width="1031" height="727" alt="image" src="https://github.com/user-attachments/assets/b38da30b-62fe-46c5-bc96-67d6fa55fb64" />
+<img width="807" height="722" alt="image" src="https://github.com/user-attachments/assets/dfea8885-d081-40cd-ad8d-c2d8859d2425" />
+
+
+
+
 
